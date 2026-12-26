@@ -1,3 +1,15 @@
+## Pretrained Backbone Weights (สำหรับเทรนโมเดล)
+
+ลิงก์ดาวน์โหลดเดิมของ YOLACT หมดอายุแล้ว สามารถกดดาวน์โหลดไฟล์ weight สำรองจาก Hugging Face แล้วนำไปเก็บใน Google Drive ของโปรเจกต์ (`MyDrive/car_damage_project/` หรือ `yolact/weights/`):
+
+| Backbone | ไฟล์ที่ต้องใช้ | ลิงก์ดาวน์โหลด | โฟลเดอร์ปลายทางใน Google Drive |
+| :--- | :--- | :--- | :--- |
+| ResNet101 | `resnet101_reducedfc.pth` | [Download](https://huggingface.co/dbolya/yolact-initial-weights/resolve/main/resnet101_reducedfc.pth) | `car_damage_project/` หรือ `yolact/weights/` |
+| ResNet50 | `resnet50-19c8e357.pth` | [Download](https://huggingface.co/dbolya/yolact-initial-weights/resolve/main/resnet50-19c8e357.pth) | `car_damage_project/` หรือ `yolact/weights/` |
+| Darknet53 | `darknet53.pth` | [Download](https://huggingface.co/dbolya/yolact-initial-weights/resolve/main/darknet53.pth) | `car_damage_project/` หรือ `yolact/weights/` |
+
+หน้าคอลเลกชันรวม: https://huggingface.co/dbolya/yolact-initial-weights
+
 ## 📂 Model Weights, Datasets & Backup Files
 
 เนื่องจากไฟล์โมเดล (`weights`), ชุดข้อมูล และไฟล์สำรอง (`.zip`) มีขนาดใหญ่เกินขีดจำกัดของ GitHub จึงจัดเก็บแยกไว้บน **Google Drive** แทน
