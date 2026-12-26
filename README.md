@@ -1,3 +1,18 @@
+## 📂 Model Weights, Datasets & Backup Files
+
+เนื่องจากไฟล์โมเดล (`weights`), ชุดข้อมูล และไฟล์สำรอง (`.zip`) มีขนาดใหญ่เกินขีดจำกัดของ GitHub จึงจัดเก็บแยกไว้บน **Google Drive** แทน
+
+[![Google Drive](https://img.shields.io/badge/Google%20Drive-Download%20Files-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1y1vY8DzpElMDvLxpX1E4Hat-nA86XLbJ)
+
+### สิ่งที่อยู่ในโฟลเดอร์ Google Drive
+| รายการ | คำอธิบาย |
+| :--- | :--- |
+| `Car-Parts-Segmentation/` | โฟลเดอร์ชุดข้อมูล / โค้ดส่วนแบ่งชิ้นส่วนรถยนต์ |
+| `yolact/` | โฟลเดอร์โค้ดและไฟล์ตั้งค่าโมเดล YOLACT |
+| `weights_backup_dec25/` | ไฟล์ weights / checkpoint ของโมเดล (สำรองข้อมูล Dec 2025) |
+| `Car-Parts-Segmentation.zip` | ไฟล์บีบอัดสำรองของ `Car-Parts-Segmentation` |
+| `yolact.zip` | ไฟล์บีบอัดสำรองของ `yolact` |
+
 # Car Parts Dataset
 **_Kitsuchart Pasupa, Phongsathorn Kittiworapanya, Napasin Hongngern & Kuntpong Woraratpanya_**
 
