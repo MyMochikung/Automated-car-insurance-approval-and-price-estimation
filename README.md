@@ -1,6 +1,6 @@
 ## Pretrained Backbone Weights (สำหรับเทรนโมเดล)
 
-ลิงก์ดาวน์โหลดเดิมของ YOLACT หมดอายุแล้ว สามารถกดดาวน์โหลดไฟล์ weight สำรองจาก Hugging Face แล้วนำไปเก็บใน Google Drive ของโปรเจกต์ (`MyDrive/car_damage_project/` หรือ `yolact/weights/`):
+นำไปเก็บใน Google Drive ของโปรเจกต์ ใส่ให้ตรง path ในกรณีที่ต้องการเริ่ม train model ใหม่
 
 | Backbone | ไฟล์ที่ต้องใช้ | ลิงก์ดาวน์โหลด | โฟลเดอร์ปลายทางใน Google Drive |
 | :--- | :--- | :--- | :--- |
